@@ -14,6 +14,10 @@ The agent working checklist in `.wbrules/index.md` is a milestone source checkli
 
 Checklist item 11a and `.wbrules/pre-1-core-principles.md` require agents to verify where a bug originates, fix it at the source within the user's authorized scope, and obtain explicit approval before changing anything outside that scope. If the source fix is blocked, the agent reports the blocker and leaves the bug open.
 
+## Alternatives for User Ideas
+
+Checklist item 12a and `.wbrules/pre-1-core-principles.md` require agents to explore a different way to achieve the user's exact outcome when the user shares an idea for consideration. Agents discuss cost, result quality, performance, and security in an **Out-of-the-box suggestion** blockquote before any implementation. The user controls whether the discussion moves to implementation and which approach is authorized.
+
 ## Rule Catalog
 
 The rule catalog in `.wbrules/README.md` explains loading order and maps rule files by phase. Keep it generic, synchronized with `.wbrules/index.md`, and free of application-specific project details.

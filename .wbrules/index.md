@@ -68,6 +68,7 @@ Status icons:
 | 11 | Domain and existing code paths understood before changing behavior | ⏳ |
 | 11a | For each bug found, traced and verified the root cause, fixed it at the source within the user-authorized scope, and obtained explicit approval before making any out-of-scope fix | ➖ |
 | 12 | User-visible correctness, safety, security, and operability treated as first-class requirements | ⏳ |
+| 12a | When the user shared an idea or asked to discuss one, evaluated a different way to deliver the same outcome and addressed it in an **Out-of-the-box suggestion** blockquote before any implementation. Compared cost, result quality, performance, and security. | ➖ |
 
 ---
 
