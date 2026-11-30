@@ -10,6 +10,10 @@ The documentation-first protocol owns mandatory reading of `.wbdocs/index.md`, `
 
 The agent working checklist in `.wbrules/index.md` is a milestone source checklist. Agents must understand the task first, select only applicable checklist items for the task, use that scoped sub-checklist internally while working, and print the completed scoped checklist once in the final response. Its milestone groups distinguish startup, scoping, discovery gates, work, validation, and closeout; missing-documentation items are discovery gates that may trigger during scoping, investigation, or implementation and must be satisfied before proceeding in the affected area. Progress updates should describe current work and blockers without repeatedly printing checklist tables. Documentation-update items remain mandatory for every task, including questions, whenever anything is changed, learned, clarified, or discovered.
 
+## Root-Cause Bug Fixes
+
+Checklist item 11a and `.wbrules/pre-1-core-principles.md` require agents to verify where a bug originates, fix it at the source within the user's authorized scope, and obtain explicit approval before changing anything outside that scope. If the source fix is blocked, the agent reports the blocker and leaves the bug open.
+
 ## Rule Catalog
 
 The rule catalog in `.wbrules/README.md` explains loading order and maps rule files by phase. Keep it generic, synchronized with `.wbrules/index.md`, and free of application-specific project details.

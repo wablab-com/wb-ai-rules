@@ -66,6 +66,7 @@ Status icons:
 | 9 | Changes are small and behavior-stable unless explicitly requested otherwise | ⏳ |
 | 10 | Correctness, clarity, and maintainability prioritised over cleverness | ⏳ |
 | 11 | Domain and existing code paths understood before changing behavior | ⏳ |
+| 11a | For each bug found, traced and verified the root cause, fixed it at the source within the user-authorized scope, and obtained explicit approval before making any out-of-scope fix | ➖ |
 | 12 | User-visible correctness, safety, security, and operability treated as first-class requirements | ⏳ |
 
 ---
