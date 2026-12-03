@@ -230,6 +230,7 @@ Status icons:
 |---|---|---|
 | 81 | All affected `.wbdocs/` pages updated | ⏳ |
 | 82 | Any fact or knowledge gained (even from a question) written into the relevant doc immediately | ⏳ |
+| 82a | Agent-facing Markdown additions and updates written in English, including English-only translations or summaries of relevant information from non-English conversations | ⏳ |
 | 83 | Newly discovered domain/feature/store/table/integration doc created using correct template | ➖ |
 | 84 | New doc registered in its index file (domains, database, or frontend index) | ➖ |
 | 85 | `.wbdocs/domains/index.md` consistent with the current domain list | ⏳ |

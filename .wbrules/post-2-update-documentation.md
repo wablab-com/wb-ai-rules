@@ -14,6 +14,10 @@ Do not close any task until this checklist is complete.
 - High-level index pages must remain concise — avoid appending changelogs or verbose history.
 - Never add project-specific content to `.wbrules/`. All project documentation belongs in `.wbdocs/`.
 
+## Language for agent-facing Markdown
+
+Use English for all prose you add or update in agent-facing Markdown, including rules, checklists, templates, and project documentation. When recording information from a chat or message in another language, preserve the relevant facts, requirements, and decisions in a concise English translation or summary. Include only the English version in the Markdown.
+
 ## Newly discovered areas
 
 If the task revealed any domain, feature, database store, table, external integration, or UI pattern that has no doc yet:
